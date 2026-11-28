@@ -27,6 +27,12 @@ export type RequestableClinic = {
     /** Hours the clinic usually takes to answer; absent until it has answered enough requests. */
     medianFirstResponseHours?: number;
     treatmentCategories: TreatmentCategory[];
+    /** Its published reviews (D178): the average out of 5 and how many; absent before the first. */
+    rating?: {average: number; count: number};
+    /** The lowest listed price per treatment type, in the clinic's currency (LV-19). */
+    fromPrices: {category: TreatmentCategory; price: number; perTooth: boolean}[];
+    /** The clinic's currency: its prices are in it, and a budget can be given in it. */
+    currency?: {_id: string; abbreviation: string};
 };
 export type RequestableClinicsResponse = {data: RequestableClinic[]};
 

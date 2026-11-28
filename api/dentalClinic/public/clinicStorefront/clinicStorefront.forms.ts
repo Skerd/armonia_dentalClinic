@@ -16,6 +16,8 @@ export const ClinicSlotsFormDef = {
     practitioner: {type: "objectId", required: false},
     fromDate:     {type: "string", required: true, format: "localDate"},
     days:         {type: "number", required: true, ...CLINIC_SLOTS_DAYS},
+    /** Moving a booked visit: its manage link, so its own time does not block the times next to it (DS-24). */
+    manageToken:  {type: "string", required: false, max: CLINIC_MANAGE_TOKEN_MAX},
 } as const;
 export type ClinicSlotsFormType = InferCreateForm<typeof ClinicSlotsFormDef>;
 

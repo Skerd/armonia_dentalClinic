@@ -12,6 +12,16 @@
         "message": "Termin {number} am {when} wurde vom Patienten abgesagt",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
+      "APPOINTMENT_RESCHEDULED": {
+        "title": "Termin vom Patienten verschoben",
+        "message": "Der Patient hat Termin {number} auf {when} verschoben",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
+      "APPOINTMENTS_TO_CLOSE": {
+        "title": "Vergangene Termine noch offen",
+        "message": "{count} vergangene Termine sind noch offen. Markieren Sie jeden als abgeschlossen oder nicht erschienen.",
+        "link": "/dentalClinic/appointments?qf_when=toClose"
+      },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Termin wartet auf Bestätigung",
         "message": "Der Termin {number} am {when} wartet noch auf Ihre Bestätigung",

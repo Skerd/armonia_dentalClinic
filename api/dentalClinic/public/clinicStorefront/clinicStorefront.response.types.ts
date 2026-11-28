@@ -41,6 +41,8 @@ export type ClinicStorefrontService = {
     durationMinutes: number;
     priceType: ClinicServicePriceType;
     price?: number;
+    /** The price is for one tooth: an implant at €650 is €650 a tooth. */
+    perTooth: boolean;
 };
 
 export type ClinicStorefrontPractitioner = {
@@ -120,6 +122,8 @@ export type PublicAppointment = {
     rescheduleUntil: string;
     canCancel: boolean;
     canReschedule: boolean;
+    /** The location's phone, for "call the clinic" (DS-25). */
+    locationPhone?: string;
 };
 
 /** A portal account's appointments across clinics, each with its clinic and manage link token. */

@@ -12,6 +12,16 @@
         "message": "L'appuntamento {number} del {when} è stato annullato dal paziente",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
+      "APPOINTMENT_RESCHEDULED": {
+        "title": "Appuntamento spostato dal paziente",
+        "message": "Il paziente ha spostato l'appuntamento {number} a {when}",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
+      "APPOINTMENTS_TO_CLOSE": {
+        "title": "Appuntamenti passati ancora aperti",
+        "message": "{count} appuntamenti passati sono ancora aperti. Segna ciascuno come completato o mancato.",
+        "link": "/dentalClinic/appointments?qf_when=toClose"
+      },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Appuntamento in attesa di conferma",
         "message": "L'appuntamento {number} del {when} attende ancora la vostra conferma",

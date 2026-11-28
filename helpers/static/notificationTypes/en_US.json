@@ -12,6 +12,16 @@
         "message": "Appointment {number} on {when} was cancelled by the patient",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
+      "APPOINTMENT_RESCHEDULED": {
+        "title": "Appointment moved by the patient",
+        "message": "The patient moved appointment {number} to {when}",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
+      "APPOINTMENTS_TO_CLOSE": {
+        "title": "Past appointments still open",
+        "message": "{count} past appointments are still open. Mark each one completed or no-show.",
+        "link": "/dentalClinic/appointments?qf_when=toClose"
+      },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Appointment waiting for confirmation",
         "message": "Appointment {number} on {when} still waits for your confirmation",

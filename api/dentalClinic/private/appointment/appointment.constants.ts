@@ -9,7 +9,8 @@ export const APPOINTMENT_STATUSES = ["pending", "confirmed", "arrived", "complet
 export type AppointmentStatus = (typeof APPOINTMENT_STATUSES)[number];
 
 /** The list's "When" quick filter: still to come (or under way), on the company's today, or over. */
-export const APPOINTMENT_WHEN = ["upcoming", "today", "past"] as const;
+/** `toClose`: over but still open, waiting for staff to mark it completed or no-show (DS-19). */
+export const APPOINTMENT_WHEN = ["upcoming", "today", "past", "toClose"] as const;
 export type AppointmentWhen = (typeof APPOINTMENT_WHEN)[number];
 
 /** Statuses whose window keeps the dentist busy. */
