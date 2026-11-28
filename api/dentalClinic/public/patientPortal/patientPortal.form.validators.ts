@@ -7,6 +7,7 @@ import {
     PatientInquiryFormDef,
     PatientMessageFormDef,
     PatientMedicalHistoryFormDef,
+    DeskMedicalHistoryFormDef,
     PatientTripDetailsFormDef,
     PayPlanDepositFormDef,
 } from "./patientPortal.forms";
@@ -37,6 +38,10 @@ export function acceptTreatmentPlanFormSchema(languageCode: string, form: any = 
 
 export function payPlanDepositFormSchema(languageCode: string, form: any = null) {
     return buildCreateZodSchema(PayPlanDepositFormDef, languageCode, form);
+}
+
+export function deskMedicalHistoryFormSchema(languageCode: string, form: any = null) {
+    return buildCreateZodSchema(DeskMedicalHistoryFormDef, languageCode, form);
 }
 
 export function patientMedicalHistoryFormSchema(languageCode: string, form: any = null) {

@@ -45,7 +45,8 @@ export type Appointment = DeletedData & OwnershipData & LifeCycleData & {
     currency?: CurrencySimple;
     policy: {cancellationDeadlineHours: number; rescheduleDeadlineHours: number};
     consent?: {version?: string; at: string};
-    timeline: {event: AppointmentTimelineEvent; at: string; note?: string}[];
+    /** `by` is the staff member who did the step; absent for the patient's own and automatic steps. */
+    timeline: {event: AppointmentTimelineEvent; at: string; by?: SimpleBlankUser; note?: string}[];
     rescheduleCount: number;
     cancelledAt?: string;
     cancelledBy?: (typeof APPOINTMENT_CANCELLED_BY)[number];

@@ -476,5 +476,15 @@
         "message": "Des rendez-vous tombent un jour de fermeture que vous avez ajouté ({}). Déplacez-les ou annulez-les d'abord.",
         "error_code": "clinic_location_closure_has_appointments",
         "status": 409
+    },
+    "appointment_arrival_too_early": {
+        "message": "Un patient peut être marqué comme arrivé à partir de {} heures avant la visite.",
+        "error_code": "appointment_arrival_too_early",
+        "status": 409
+    },
+    "appointment_already_booked": {
+        "message": "Ce rendez-vous a déjà été réservé : le formulaire a été envoyé deux fois.",
+        "error_code": "appointment_already_booked",
+        "status": 409
     }
 }

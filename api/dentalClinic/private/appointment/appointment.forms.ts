@@ -1,4 +1,5 @@
 import type {InferCreateForm} from "../../../../../core/helpers/schemaDefBuilder";
+import {PATIENT_LANGUAGES} from "../../../../constants";
 import {
     APPOINTMENT_IDEMPOTENCY_KEY,
     APPOINTMENT_NOTE_MAX,
@@ -45,11 +46,21 @@ export const CreateAppointmentFormDef = {
     /** The patient's existing folder; picked, its contact is used and the fields below may stay empty. */
     patientRecord:  {type: "objectId", required: false},
     patient:        {type: "embedded", required: false, items: StaffAppointmentPatientDef},
+    /** A new patient's language for every email; the staff member's own language otherwise (DS-16). */
+    patientLanguage: {type: "enum", required: false, options: PATIENT_LANGUAGES},
     customer:       {type: "objectId", required: false},
     note:           {type: "string", required: false, max: APPOINTMENT_NOTE_MAX},
     idempotencyKey: {type: "string", required: true, ...APPOINTMENT_IDEMPOTENCY_KEY},
 } as const;
 export type CreateAppointmentFormType = InferCreateForm<typeof CreateAppointmentFormDef>;
+
+/** A wrong email or phone on a booking, put right by staff (DS-04); the folder follows. */
+export const CorrectAppointmentContactFormDef = {
+    _id:   {type: "objectId", required: true},
+    email: {type: "string", required: true, format: "email"},
+    phone: {type: "string", required: true, min: 1, max: APPOINTMENT_PATIENT_PHONE_MAX},
+} as const;
+export type CorrectAppointmentContactFormType = InferCreateForm<typeof CorrectAppointmentContactFormDef>;
 
 export const CancelAppointmentFormDef = {
     _id:    {type: "objectId", required: true},

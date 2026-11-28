@@ -476,5 +476,15 @@
         "message": "Auf einen hinzugefügten Schliesstag fallen Termine ({}). Verschieben oder sagen Sie diese zuerst ab.",
         "error_code": "clinic_location_closure_has_appointments",
         "status": 409
+    },
+    "appointment_arrival_too_early": {
+        "message": "Ein Patient kann ab {} Stunden vor dem Termin als eingetroffen markiert werden.",
+        "error_code": "appointment_arrival_too_early",
+        "status": 409
+    },
+    "appointment_already_booked": {
+        "message": "Dieser Termin wurde bereits gebucht: das Formular wurde zweimal gesendet.",
+        "error_code": "appointment_already_booked",
+        "status": 409
     }
 }

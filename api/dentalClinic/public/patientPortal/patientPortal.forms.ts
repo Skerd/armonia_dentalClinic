@@ -92,6 +92,15 @@ export const PatientMedicalHistoryFormDef = {
 } as const;
 export type PatientMedicalHistoryFormType = InferCreateForm<typeof PatientMedicalHistoryFormDef>;
 
+/** The same questionnaire filled in with the patient at the clinic's desk (LV-06), for their folder. */
+export const DeskMedicalHistoryFormDef = {
+    _id:         {type: "objectId", required: true},
+    answers:     PatientMedicalHistoryFormDef.answers,
+    medications: PatientMedicalHistoryFormDef.medications,
+    signedName:  PatientMedicalHistoryFormDef.signedName,
+} as const;
+export type DeskMedicalHistoryFormType = InferCreateForm<typeof DeskMedicalHistoryFormDef>;
+
 /** What the patient fills in for a trip the clinic planned: their flights and where they stay. */
 export const PatientTripDetailsFormDef = {
     trip:            {type: "objectId", required: true},

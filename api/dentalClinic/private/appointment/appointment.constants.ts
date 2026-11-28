@@ -1,10 +1,11 @@
 /**
  * pending   — booked online, waiting for the clinic to confirm (only when the clinic asks for that)
  * confirmed — booked
+ * arrived   — the patient is in the waiting room (D203)
  * completed / cancelled / no_show — closed
  * A reschedule is a timeline event, not a status.
  */
-export const APPOINTMENT_STATUSES = ["pending", "confirmed", "completed", "cancelled", "no_show"] as const;
+export const APPOINTMENT_STATUSES = ["pending", "confirmed", "arrived", "completed", "cancelled", "no_show"] as const;
 export type AppointmentStatus = (typeof APPOINTMENT_STATUSES)[number];
 
 /** The list's "When" quick filter: still to come (or under way), on the company's today, or over. */
@@ -12,13 +13,16 @@ export const APPOINTMENT_WHEN = ["upcoming", "today", "past"] as const;
 export type AppointmentWhen = (typeof APPOINTMENT_WHEN)[number];
 
 /** Statuses whose window keeps the dentist busy. */
-export const APPOINTMENT_BLOCKING_STATUSES: readonly AppointmentStatus[] = ["pending", "confirmed"];
+export const APPOINTMENT_BLOCKING_STATUSES: readonly AppointmentStatus[] = ["pending", "confirmed", "arrived"];
+
+/** How long before the start the front desk may mark a patient as arrived (D203). */
+export const APPOINTMENT_ARRIVAL_WINDOW_MINUTES = 120;
 
 export const APPOINTMENT_SOURCES = ["online", "staff"] as const;
 export const APPOINTMENT_CANCELLED_BY = ["patient", "staff"] as const;
 
 /** `confirmation_reminded`: staff were reminded that an online request still waits for their confirmation. */
-export const APPOINTMENT_TIMELINE_EVENTS = ["created", "confirmed", "rescheduled", "cancelled", "completed", "no_show", "anonymized", "confirmation_reminded"] as const;
+export const APPOINTMENT_TIMELINE_EVENTS = ["created", "confirmed", "rescheduled", "cancelled", "completed", "no_show", "anonymized", "confirmation_reminded", "arrived"] as const;
 export type AppointmentTimelineEvent = (typeof APPOINTMENT_TIMELINE_EVENTS)[number];
 
 /** `purpose` of the guest "manage your appointment" link. */

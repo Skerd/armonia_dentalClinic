@@ -476,5 +476,15 @@
         "message": "Alcuni appuntamenti cadono in un giorno di chiusura che hai aggiunto ({}). Spostali o annullali prima.",
         "error_code": "clinic_location_closure_has_appointments",
         "status": 409
+    },
+    "appointment_arrival_too_early": {
+        "message": "Un paziente può essere segnato come arrivato da {} ore prima della visita.",
+        "error_code": "appointment_arrival_too_early",
+        "status": 409
+    },
+    "appointment_already_booked": {
+        "message": "Questo appuntamento è già stato prenotato: il modulo è stato inviato due volte.",
+        "error_code": "appointment_already_booked",
+        "status": 409
     }
 }

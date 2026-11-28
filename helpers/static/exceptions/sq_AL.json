@@ -476,5 +476,15 @@
         "message": "Disa takime bien në një ditë mbylljeje që shtuat ({}). Zhvendosini ose anulojini fillimisht.",
         "error_code": "clinic_location_closure_has_appointments",
         "status": 409
+    },
+    "appointment_arrival_too_early": {
+        "message": "Pacienti mund të shënohet si i mbërritur nga {} orë para vizitës.",
+        "error_code": "appointment_arrival_too_early",
+        "status": 409
+    },
+    "appointment_already_booked": {
+        "message": "Ky takim është rezervuar tashmë: formulari u dërgua dy herë.",
+        "error_code": "appointment_already_booked",
+        "status": 409
     }
 }
