@@ -421,5 +421,25 @@
         "message": "Le recensioni le scrivono solo i pazienti, dal link nell'e-mail dell'appuntamento, e compaiono subito. Se una viola le regole, segnalala alla piattaforma.",
         "error_code": "clinic_review_written_by_patient_only",
         "status": 403
+    },
+    "treatment_plan_clinic_unavailable": {
+        "message": "Questa clinica al momento non è disponibile sulla piattaforma, quindi il suo preventivo non può essere accettato. Scegli il preventivo di un'altra clinica.",
+        "error_code": "treatment_plan_clinic_unavailable",
+        "status": 409
+    },
+    "inquiry_patient_request_not_deletable": {
+        "message": "Una richiesta inviata da un paziente dal proprio account non può essere eliminata. Rifiutala invece, così il paziente viene avvisato.",
+        "error_code": "inquiry_patient_request_not_deletable",
+        "status": 409
+    },
+    "appointment_customer_not_found": {
+        "message": "Questo account non è di un paziente della clinica. Scegli invece la cartella del paziente.",
+        "error_code": "appointment_customer_not_found",
+        "status": 404
+    },
+    "clinic_review_not_eligible": {
+        "message": "Le recensioni arrivano da pazienti che hanno prenotato online o hanno un account verificato, quindi questa visita non può essere recensita.",
+        "error_code": "clinic_review_not_eligible",
+        "status": 403
     }
 }

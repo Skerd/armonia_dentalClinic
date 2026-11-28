@@ -421,5 +421,25 @@
         "message": "Bewertungen schreiben nur die Patienten selbst, über den Link in ihrer Termin-E-Mail, und sie erscheinen sofort. Verstösst eine gegen die Regeln, melden Sie sie der Plattform.",
         "error_code": "clinic_review_written_by_patient_only",
         "status": 403
+    },
+    "treatment_plan_clinic_unavailable": {
+        "message": "Diese Praxis ist derzeit nicht auf der Plattform verfügbar, daher kann ihr Angebot nicht angenommen werden. Wählen Sie das Angebot einer anderen Praxis.",
+        "error_code": "treatment_plan_clinic_unavailable",
+        "status": 409
+    },
+    "inquiry_patient_request_not_deletable": {
+        "message": "Eine Anfrage, die ein Patient aus seinem Konto gesendet hat, kann nicht gelöscht werden. Lehnen Sie sie stattdessen ab, damit der Patient informiert wird.",
+        "error_code": "inquiry_patient_request_not_deletable",
+        "status": 409
+    },
+    "appointment_customer_not_found": {
+        "message": "Dieses Konto gehört zu keinem Patienten der Praxis. Wählen Sie stattdessen die Patientenakte.",
+        "error_code": "appointment_customer_not_found",
+        "status": 404
+    },
+    "clinic_review_not_eligible": {
+        "message": "Bewertungen stammen von Patienten, die online gebucht haben oder ein bestätigtes Konto besitzen. Dieser Besuch kann daher nicht bewertet werden.",
+        "error_code": "clinic_review_not_eligible",
+        "status": 403
     }
 }

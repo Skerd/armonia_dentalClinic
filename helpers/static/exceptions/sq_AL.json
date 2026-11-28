@@ -421,5 +421,25 @@
         "message": "Vlerësimet i shkruajnë vetëm pacientët, nga lidhja në email-in e takimit, dhe shfaqen menjëherë. Nëse një vlerësim shkel rregullat, raportojeni te platforma.",
         "error_code": "clinic_review_written_by_patient_only",
         "status": 403
+    },
+    "treatment_plan_clinic_unavailable": {
+        "message": "Kjo klinikë nuk është e disponueshme në platformë tani, ndaj oferta e saj nuk mund të pranohet. Zgjidhni ofertën e një klinike tjetër.",
+        "error_code": "treatment_plan_clinic_unavailable",
+        "status": 409
+    },
+    "inquiry_patient_request_not_deletable": {
+        "message": "Një kërkesë që pacienti e ka dërguar nga llogaria e vet nuk mund të fshihet. Refuzojeni, që pacienti të njoftohet.",
+        "error_code": "inquiry_patient_request_not_deletable",
+        "status": 409
+    },
+    "appointment_customer_not_found": {
+        "message": "Kjo llogari nuk i përket asnjë pacienti të klinikës. Zgjidhni dosjen e pacientit.",
+        "error_code": "appointment_customer_not_found",
+        "status": 404
+    },
+    "clinic_review_not_eligible": {
+        "message": "Vlerësimet vijnë nga pacientë që kanë rezervuar online ose kanë llogari të verifikuar, ndaj kjo vizitë nuk mund të vlerësohet.",
+        "error_code": "clinic_review_not_eligible",
+        "status": 403
     }
 }

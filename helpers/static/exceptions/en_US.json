@@ -421,5 +421,25 @@
         "message": "Reviews are written by patients, from the link in their appointment email, and show at once. If one breaks the rules, report it to the platform.",
         "error_code": "clinic_review_written_by_patient_only",
         "status": 403
+    },
+    "treatment_plan_clinic_unavailable": {
+        "message": "This clinic is not available on the platform right now, so its quote cannot be accepted. Choose another clinic's quote.",
+        "error_code": "treatment_plan_clinic_unavailable",
+        "status": 409
+    },
+    "inquiry_patient_request_not_deletable": {
+        "message": "A request a patient sent from their account cannot be deleted. Decline it instead, so the patient is told.",
+        "error_code": "inquiry_patient_request_not_deletable",
+        "status": 409
+    },
+    "appointment_customer_not_found": {
+        "message": "This account is not one of the clinic's patients. Pick the patient's folder instead.",
+        "error_code": "appointment_customer_not_found",
+        "status": 404
+    },
+    "clinic_review_not_eligible": {
+        "message": "Reviews come from patients who booked online or have a verified account, so this visit cannot be reviewed.",
+        "error_code": "clinic_review_not_eligible",
+        "status": 403
     }
 }

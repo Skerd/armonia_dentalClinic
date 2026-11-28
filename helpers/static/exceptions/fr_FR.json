@@ -421,5 +421,25 @@
         "message": "Seuls les patients écrivent leurs avis, depuis le lien de leur e-mail de rendez-vous, et ils s'affichent aussitôt. Si un avis enfreint les règles, signalez-le à la plateforme.",
         "error_code": "clinic_review_written_by_patient_only",
         "status": 403
+    },
+    "treatment_plan_clinic_unavailable": {
+        "message": "Cette clinique n'est pas disponible sur la plateforme pour le moment, son devis ne peut donc pas être accepté. Choisissez le devis d'une autre clinique.",
+        "error_code": "treatment_plan_clinic_unavailable",
+        "status": 409
+    },
+    "inquiry_patient_request_not_deletable": {
+        "message": "Une demande envoyée par un patient depuis son compte ne peut pas être supprimée. Refusez-la plutôt, afin que le patient soit prévenu.",
+        "error_code": "inquiry_patient_request_not_deletable",
+        "status": 409
+    },
+    "appointment_customer_not_found": {
+        "message": "Ce compte n'est pas celui d'un patient de la clinique. Choisissez plutôt le dossier du patient.",
+        "error_code": "appointment_customer_not_found",
+        "status": 404
+    },
+    "clinic_review_not_eligible": {
+        "message": "Les avis viennent de patients ayant réservé en ligne ou disposant d'un compte vérifié : cette visite ne peut donc pas être évaluée.",
+        "error_code": "clinic_review_not_eligible",
+        "status": 403
     }
 }

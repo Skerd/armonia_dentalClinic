@@ -116,7 +116,6 @@ export type PublicAppointment = {
     startAt: string;
     endAt: string;
     patient: AppointmentPatient;
-    note?: string;
     cancelUntil: string;
     rescheduleUntil: string;
     canCancel: boolean;
