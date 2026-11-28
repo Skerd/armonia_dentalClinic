@@ -27,6 +27,16 @@
         "message": "Neue Kostenvoranschlagsanfrage {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
+      "INQUIRY_ASSIGNED": {
+        "title": "Anfrage Ihnen zugewiesen",
+        "message": "Die Anfrage {number} wurde Ihnen zugewiesen",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
+      "INQUIRY_CONTACT_SHARED": {
+        "title": "Patient hat Kontaktdaten geteilt",
+        "message": "Der Patient der Anfrage {number} hat seine Kontaktdaten geteilt: Sie können ihn jetzt anrufen oder anschreiben",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
       "INQUIRY_MESSAGE": {
         "title": "Neue Patientennachricht",
         "message": "Neue Patientennachricht zur Anfrage {number}",

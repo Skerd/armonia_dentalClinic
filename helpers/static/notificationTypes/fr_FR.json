@@ -27,6 +27,16 @@
         "message": "Nouvelle demande de devis {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
+      "INQUIRY_ASSIGNED": {
+        "title": "Demande qui vous est attribuée",
+        "message": "La demande {number} vous a été attribuée",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
+      "INQUIRY_CONTACT_SHARED": {
+        "title": "Le patient a partagé ses coordonnées",
+        "message": "Le patient de la demande {number} a partagé ses coordonnées : vous pouvez maintenant l'appeler ou lui écrire",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
       "INQUIRY_MESSAGE": {
         "title": "Nouveau message du patient",
         "message": "Nouveau message du patient sur la demande {number}",

@@ -27,6 +27,16 @@
         "message": "Kërkesë e re për ofertë {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
+      "INQUIRY_ASSIGNED": {
+        "title": "Kërkesë e caktuar për ju",
+        "message": "Kërkesa {number} ju është caktuar juve",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
+      "INQUIRY_CONTACT_SHARED": {
+        "title": "Pacienti ndau kontaktet",
+        "message": "Pacienti i kërkesës {number} ndau kontaktet e tij: tani mund ta telefononi ose t'i shkruani",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
       "INQUIRY_MESSAGE": {
         "title": "Mesazh i ri nga pacienti",
         "message": "Mesazh i ri nga pacienti për kërkesën {number}",

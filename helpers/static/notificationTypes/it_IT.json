@@ -27,6 +27,16 @@
         "message": "Nuova richiesta di preventivo {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
+      "INQUIRY_ASSIGNED": {
+        "title": "Richiesta assegnata a te",
+        "message": "La richiesta {number} è stata assegnata a te",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
+      "INQUIRY_CONTACT_SHARED": {
+        "title": "Il paziente ha condiviso i contatti",
+        "message": "Il paziente della richiesta {number} ha condiviso i suoi contatti: ora puoi chiamarlo o scrivergli",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
       "INQUIRY_MESSAGE": {
         "title": "Nuovo messaggio del paziente",
         "message": "Nuovo messaggio del paziente sulla richiesta {number}",

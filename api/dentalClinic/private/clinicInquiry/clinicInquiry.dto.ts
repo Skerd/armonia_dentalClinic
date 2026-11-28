@@ -48,6 +48,8 @@ export type ClinicInquiry = DeletedData & OwnershipData & LifeCycleData & {
     contactShared: boolean;
     /** Sent by the patient's own account (portal or clinic site): the patient's too, so the clinic declines it, never deletes it. */
     fromPatientAccount: boolean;
+    /** When the clinic should answer by (its response target), while nothing the patient sees has gone out; lists only. */
+    answerBy?: string;
     treatmentsWanted: TreatmentCategory[];
     description?: string;
     travelFrom?: string;

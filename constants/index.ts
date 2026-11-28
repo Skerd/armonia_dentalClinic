@@ -46,6 +46,16 @@ export type PatientSource = (typeof PATIENT_SOURCES)[number];
  * folder from it; the patient's other clinics are unaffected.
  */
 export const INQUIRY_STATUSES = ["new", "in_review", "info_requested", "quoted", "declined", "lost", "withdrawn", "converted"] as const;
+/** The request inbox's tabs and the statuses each one shows (LV-07). */
+export const INQUIRY_INBOX_TABS = {
+    needsAnswer: ["new", "in_review"],
+    waiting: ["info_requested"],
+    quoted: ["quoted"],
+    won: ["converted"],
+    closed: ["declined", "lost", "withdrawn"],
+} as const satisfies Record<string, readonly (typeof INQUIRY_STATUSES)[number][]>;
+export type InquiryInboxTab = keyof typeof INQUIRY_INBOX_TABS;
+export const INQUIRY_INBOX_TAB_KEYS = Object.keys(INQUIRY_INBOX_TABS) as InquiryInboxTab[];
 export type InquiryStatus = (typeof INQUIRY_STATUSES)[number];
 /** Statuses in which the clinic and the patient can still talk and add files. */
 export const INQUIRY_OPEN_STATUSES: readonly InquiryStatus[] = ["new", "in_review", "info_requested", "quoted"];

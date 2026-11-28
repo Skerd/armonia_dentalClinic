@@ -27,6 +27,16 @@
         "message": "New estimate request {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
+      "INQUIRY_ASSIGNED": {
+        "title": "Request assigned to you",
+        "message": "Request {number} was assigned to you",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
+      "INQUIRY_CONTACT_SHARED": {
+        "title": "Patient shared their contact",
+        "message": "The patient of request {number} shared their contact details: you can call or write to them now",
+        "link": "/dentalClinic/inquiries?open={inquiryId}"
+      },
       "INQUIRY_MESSAGE": {
         "title": "New patient message",
         "message": "New patient message on request {number}",
