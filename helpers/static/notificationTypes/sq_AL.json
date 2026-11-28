@@ -12,6 +12,16 @@
         "message": "Takimi {number} më {when} u anulua nga pacienti",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
+      "APPOINTMENT_AWAITING_CONFIRMATION": {
+        "title": "Takim në pritje të konfirmimit",
+        "message": "Takimi {number} më {when} ende pret konfirmimin tuaj",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
+      "APPOINTMENT_NOT_CONFIRMED": {
+        "title": "Kërkesë për takim e pakonfirmuar",
+        "message": "Takimi {number} më {when} u anulua: askush nuk e konfirmoi në kohë. Pacienti u njoftua.",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
       "INQUIRY_NEW": {
         "title": "Kërkesë e re për ofertë",
         "message": "Kërkesë e re për ofertë {number}",

@@ -441,5 +441,40 @@
         "message": "Les avis viennent de patients ayant réservé en ligne ou disposant d'un compte vérifié : cette visite ne peut donc pas être évaluée.",
         "error_code": "clinic_review_not_eligible",
         "status": 403
+    },
+    "treatment_plan_valid_until_past": {
+        "message": "La date « valable jusqu'au » du devis est passée. Choisissez une date plus tardive avant de l'envoyer.",
+        "error_code": "treatment_plan_valid_until_past",
+        "status": 409
+    },
+    "clinic_setup_missing_bank_account": {
+        "message": "Ajoutez d'abord le compte bancaire de la clinique sur la page Entreprise : les patients de l'étranger paient leur acompte par virement.",
+        "error_code": "clinic_setup_missing_bank_account",
+        "status": 409
+    },
+    "appointment_cancel_before_delete": {
+        "message": "Ce rendez-vous est encore à venir. Annulez-le plutôt, pour que le patient soit prévenu et le créneau libéré.",
+        "error_code": "appointment_cancel_before_delete",
+        "status": 409
+    },
+    "clinic_location_has_future_appointments": {
+        "message": "Ce site a des rendez-vous à venir ({}). Déplacez-les ou annulez-les d'abord.",
+        "error_code": "clinic_location_has_future_appointments",
+        "status": 409
+    },
+    "clinic_service_has_future_appointments": {
+        "message": "Ce soin a des rendez-vous à venir ({}). Déplacez-les ou annulez-les d'abord.",
+        "error_code": "clinic_service_has_future_appointments",
+        "status": 409
+    },
+    "practitioner_removed_has_future_appointments": {
+        "message": "Ce dentiste a des rendez-vous à venir ({}) sur un site ou pour un soin que vous avez retiré. Déplacez-les ou annulez-les d'abord.",
+        "error_code": "practitioner_removed_has_future_appointments",
+        "status": 409
+    },
+    "clinic_location_closure_has_appointments": {
+        "message": "Des rendez-vous tombent un jour de fermeture que vous avez ajouté ({}). Déplacez-les ou annulez-les d'abord.",
+        "error_code": "clinic_location_closure_has_appointments",
+        "status": 409
     }
 }

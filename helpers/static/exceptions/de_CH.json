@@ -441,5 +441,40 @@
         "message": "Bewertungen stammen von Patienten, die online gebucht haben oder ein bestätigtes Konto besitzen. Dieser Besuch kann daher nicht bewertet werden.",
         "error_code": "clinic_review_not_eligible",
         "status": 403
+    },
+    "treatment_plan_valid_until_past": {
+        "message": "Das Datum «gültig bis» des Angebots ist vorbei. Wählen Sie vor dem Senden ein späteres Datum.",
+        "error_code": "treatment_plan_valid_until_past",
+        "status": 409
+    },
+    "clinic_setup_missing_bank_account": {
+        "message": "Erfassen Sie zuerst das Bankkonto der Praxis auf der Seite «Firma»: Patienten aus dem Ausland zahlen die Anzahlung per Überweisung.",
+        "error_code": "clinic_setup_missing_bank_account",
+        "status": 409
+    },
+    "appointment_cancel_before_delete": {
+        "message": "Dieser Termin steht noch bevor. Sagen Sie ihn stattdessen ab, damit der Patient informiert und die Zeit frei wird.",
+        "error_code": "appointment_cancel_before_delete",
+        "status": 409
+    },
+    "clinic_location_has_future_appointments": {
+        "message": "Dieser Standort hat anstehende Termine ({}). Verschieben oder sagen Sie diese zuerst ab.",
+        "error_code": "clinic_location_has_future_appointments",
+        "status": 409
+    },
+    "clinic_service_has_future_appointments": {
+        "message": "Für diese Behandlung gibt es anstehende Termine ({}). Verschieben oder sagen Sie diese zuerst ab.",
+        "error_code": "clinic_service_has_future_appointments",
+        "status": 409
+    },
+    "practitioner_removed_has_future_appointments": {
+        "message": "Diese Zahnärztin oder dieser Zahnarzt hat anstehende Termine ({}) an einem entfernten Standort oder für eine entfernte Behandlung. Verschieben oder sagen Sie diese zuerst ab.",
+        "error_code": "practitioner_removed_has_future_appointments",
+        "status": 409
+    },
+    "clinic_location_closure_has_appointments": {
+        "message": "Auf einen hinzugefügten Schliesstag fallen Termine ({}). Verschieben oder sagen Sie diese zuerst ab.",
+        "error_code": "clinic_location_closure_has_appointments",
+        "status": 409
     }
 }

@@ -12,6 +12,16 @@
         "message": "L'appuntamento {number} del {when} è stato annullato dal paziente",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
+      "APPOINTMENT_AWAITING_CONFIRMATION": {
+        "title": "Appuntamento in attesa di conferma",
+        "message": "L'appuntamento {number} del {when} attende ancora la vostra conferma",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
+      "APPOINTMENT_NOT_CONFIRMED": {
+        "title": "Richiesta di appuntamento non confermata",
+        "message": "L'appuntamento {number} del {when} è stato annullato: nessuno l'ha confermato in tempo. Il paziente è stato avvisato.",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
       "INQUIRY_NEW": {
         "title": "Nuova richiesta di preventivo",
         "message": "Nuova richiesta di preventivo {number}",

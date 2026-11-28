@@ -441,5 +441,40 @@
         "message": "Reviews come from patients who booked online or have a verified account, so this visit cannot be reviewed.",
         "error_code": "clinic_review_not_eligible",
         "status": 403
+    },
+    "treatment_plan_valid_until_past": {
+        "message": "The quote's \"valid until\" date has passed. Pick a later date before sending it.",
+        "error_code": "treatment_plan_valid_until_past",
+        "status": 409
+    },
+    "clinic_setup_missing_bank_account": {
+        "message": "Add the clinic's bank account on the Company page first: patients abroad pay their deposit by bank transfer.",
+        "error_code": "clinic_setup_missing_bank_account",
+        "status": 409
+    },
+    "appointment_cancel_before_delete": {
+        "message": "This appointment is still to come. Cancel it instead, so the patient is told and the time is freed.",
+        "error_code": "appointment_cancel_before_delete",
+        "status": 409
+    },
+    "clinic_location_has_future_appointments": {
+        "message": "This location has upcoming appointments ({}). Move or cancel them first.",
+        "error_code": "clinic_location_has_future_appointments",
+        "status": 409
+    },
+    "clinic_service_has_future_appointments": {
+        "message": "This treatment has upcoming appointments ({}). Move or cancel them first.",
+        "error_code": "clinic_service_has_future_appointments",
+        "status": 409
+    },
+    "practitioner_removed_has_future_appointments": {
+        "message": "This dentist has upcoming appointments ({}) at a location or for a treatment you removed. Move or cancel them first.",
+        "error_code": "practitioner_removed_has_future_appointments",
+        "status": 409
+    },
+    "clinic_location_closure_has_appointments": {
+        "message": "Appointments fall on a closure day you added ({}). Move or cancel them first.",
+        "error_code": "clinic_location_closure_has_appointments",
+        "status": 409
     }
 }

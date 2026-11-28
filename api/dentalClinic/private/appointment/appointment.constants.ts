@@ -17,7 +17,8 @@ export const APPOINTMENT_BLOCKING_STATUSES: readonly AppointmentStatus[] = ["pen
 export const APPOINTMENT_SOURCES = ["online", "staff"] as const;
 export const APPOINTMENT_CANCELLED_BY = ["patient", "staff"] as const;
 
-export const APPOINTMENT_TIMELINE_EVENTS = ["created", "confirmed", "rescheduled", "cancelled", "completed", "no_show", "anonymized"] as const;
+/** `confirmation_reminded`: staff were reminded that an online request still waits for their confirmation. */
+export const APPOINTMENT_TIMELINE_EVENTS = ["created", "confirmed", "rescheduled", "cancelled", "completed", "no_show", "anonymized", "confirmation_reminded"] as const;
 export type AppointmentTimelineEvent = (typeof APPOINTMENT_TIMELINE_EVENTS)[number];
 
 /** `purpose` of the guest "manage your appointment" link. */

@@ -441,5 +441,40 @@
         "message": "Vlerësimet vijnë nga pacientë që kanë rezervuar online ose kanë llogari të verifikuar, ndaj kjo vizitë nuk mund të vlerësohet.",
         "error_code": "clinic_review_not_eligible",
         "status": 403
+    },
+    "treatment_plan_valid_until_past": {
+        "message": "Data «e vlefshme deri më» e ofertës ka kaluar. Zgjidhni një datë më të vonë para se ta dërgoni.",
+        "error_code": "treatment_plan_valid_until_past",
+        "status": 409
+    },
+    "clinic_setup_missing_bank_account": {
+        "message": "Shtoni fillimisht llogarinë bankare të klinikës te faqja Kompania: pacientët nga jashtë e paguajnë paradhënien me transfertë bankare.",
+        "error_code": "clinic_setup_missing_bank_account",
+        "status": 409
+    },
+    "appointment_cancel_before_delete": {
+        "message": "Ky takim është ende përpara. Anulojeni, që pacienti të njoftohet dhe ora të lirohet.",
+        "error_code": "appointment_cancel_before_delete",
+        "status": 409
+    },
+    "clinic_location_has_future_appointments": {
+        "message": "Kjo vendndodhje ka takime të ardhshme ({}). Zhvendosini ose anulojini fillimisht.",
+        "error_code": "clinic_location_has_future_appointments",
+        "status": 409
+    },
+    "clinic_service_has_future_appointments": {
+        "message": "Ky trajtim ka takime të ardhshme ({}). Zhvendosini ose anulojini fillimisht.",
+        "error_code": "clinic_service_has_future_appointments",
+        "status": 409
+    },
+    "practitioner_removed_has_future_appointments": {
+        "message": "Ky dentist ka takime të ardhshme ({}) në një vendndodhje ose për një trajtim që hoqët. Zhvendosini ose anulojini fillimisht.",
+        "error_code": "practitioner_removed_has_future_appointments",
+        "status": 409
+    },
+    "clinic_location_closure_has_appointments": {
+        "message": "Disa takime bien në një ditë mbylljeje që shtuat ({}). Zhvendosini ose anulojini fillimisht.",
+        "error_code": "clinic_location_closure_has_appointments",
+        "status": 409
     }
 }

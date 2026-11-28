@@ -12,6 +12,16 @@
         "message": "Appointment {number} on {when} was cancelled by the patient",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
+      "APPOINTMENT_AWAITING_CONFIRMATION": {
+        "title": "Appointment waiting for confirmation",
+        "message": "Appointment {number} on {when} still waits for your confirmation",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
+      "APPOINTMENT_NOT_CONFIRMED": {
+        "title": "Appointment request not confirmed",
+        "message": "Appointment {number} on {when} was cancelled: nobody confirmed it in time. The patient was told.",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
       "INQUIRY_NEW": {
         "title": "New estimate request",
         "message": "New estimate request {number}",

@@ -8,6 +8,8 @@ import type {DepositType, TreatmentPlanAcceptanceChannel, TreatmentPlanLineKind,
 
 export const TREATMENT_PLAN_TIMELINE_EVENTS = [
     "created", "sent", "revised", "accepted", "rejected", "expired", "superseded", "payment_received", "payment_failed", "refunded",
+    // The patient was reminded the quote ends soon (once per quote).
+    "expiry_reminded",
 ] as const;
 export type TreatmentPlanTimelineEvent = (typeof TREATMENT_PLAN_TIMELINE_EVENTS)[number];
 

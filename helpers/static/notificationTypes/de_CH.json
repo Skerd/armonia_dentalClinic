@@ -12,6 +12,16 @@
         "message": "Termin {number} am {when} wurde vom Patienten abgesagt",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
+      "APPOINTMENT_AWAITING_CONFIRMATION": {
+        "title": "Termin wartet auf Bestätigung",
+        "message": "Der Termin {number} am {when} wartet noch auf Ihre Bestätigung",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
+      "APPOINTMENT_NOT_CONFIRMED": {
+        "title": "Terminanfrage nicht bestätigt",
+        "message": "Der Termin {number} am {when} wurde abgesagt: niemand hat ihn rechtzeitig bestätigt. Der Patient wurde informiert.",
+        "link": "/dentalClinic/appointments?open={appointmentId}"
+      },
       "INQUIRY_NEW": {
         "title": "Neue Kostenvoranschlagsanfrage",
         "message": "Neue Kostenvoranschlagsanfrage {number}",
