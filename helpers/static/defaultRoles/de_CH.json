@@ -5,7 +5,7 @@
   },
   "clinic_receptionist": {
     "name": "Empfang",
-    "description": "Arbeitet am Empfang: bucht, verschiebt, bestätigt und storniert Termine, hält Patientenakten und Reisen (Ankünfte, Flughafentransfers) aktuell, erfasst Abwesenheiten und veröffentlicht Bewertungen von Patienten. Kann Behandlungen, das Team oder Einstellungen nicht ändern und sieht keine Krankengeschichten, Röntgenbilder oder Fotos."
+    "description": "Arbeitet am Empfang: bucht, verschiebt, bestätigt und storniert Termine, hält Patientenakten und Reisen (Ankünfte, Flughafentransfers) aktuell, erfasst Abwesenheiten und liest die Bewertungen von Patienten. Kann Behandlungen, das Team oder Einstellungen nicht ändern und sieht keine Krankengeschichten, Röntgenbilder oder Fotos."
   },
   "clinic_dentist": {
     "name": "Zahnarzt",
@@ -13,6 +13,6 @@
   },
   "clinic_coordinator": {
     "name": "Patientenkoordinator",
-    "description": "Bearbeitet die Kostenvoranschlagsanfragen aus dem Portal und von der Website der Klinik: antwortet Patienten, fordert Röntgenbilder und Fotos an, erstellt und versendet Offerten, eröffnet die Patientenakte und plant die Reisen. Liest Behandlungen, Team und Termine."
+    "description": "Bearbeitet die Kostenanfragen aus dem Portal und von der Website der Praxis: beantwortet Patienten, fordert Röntgenbilder und Fotos an, erstellt und sendet Angebote, legt die Patientenakte an, plant ihre Reisen und bucht ihre Termine. Liest die Behandlungen und das Team."
   }
 }

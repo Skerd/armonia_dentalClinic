@@ -5,7 +5,7 @@
   },
   "clinic_receptionist": {
     "name": "Réceptionniste",
-    "description": "Travaille à l'accueil : réserve, déplace, confirme et annule les rendez-vous, tient à jour les dossiers patients et les voyages (arrivées, transferts aéroport), saisit les absences et publie les avis des patients. Ne peut pas modifier les traitements, l'équipe ni les paramètres, et ne voit pas les antécédents médicaux, radiographies ni photos."
+    "description": "Travaille à l'accueil : réserve, déplace, confirme et annule les rendez-vous, tient à jour les dossiers patients et les voyages (arrivées, transferts aéroport), saisit les absences et lit les avis des patients. Ne peut pas modifier les traitements, l'équipe ni les paramètres, et ne voit pas les antécédents médicaux, radiographies ni photos."
   },
   "clinic_dentist": {
     "name": "Dentiste",
@@ -13,6 +13,6 @@
   },
   "clinic_coordinator": {
     "name": "Coordinateur patients",
-    "description": "Traite les demandes de devis venant du portail et du site de la clinique : répond aux patients, demande radiographies et photos, prépare et envoie les devis, ouvre leur dossier patient et planifie leurs voyages. Consulte les traitements, l'équipe et les rendez-vous."
+    "description": "Traite les demandes de devis du portail et du site du cabinet : répond aux patients, demande radiographies et photos, prépare et envoie les devis, ouvre leur dossier patient, organise leurs voyages et réserve leurs rendez-vous. Lit les soins et l'équipe."
   }
 }

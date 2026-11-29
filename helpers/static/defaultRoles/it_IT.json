@@ -5,7 +5,7 @@
   },
   "clinic_receptionist": {
     "name": "Addetto alla reception",
-    "description": "Lavora alla reception: prenota, sposta, conferma e annulla gli appuntamenti, tiene aggiornate le cartelle dei pazienti e i viaggi (arrivi, transfer dall'aeroporto), registra le assenze e pubblica le recensioni dei pazienti. Non può modificare trattamenti, team o impostazioni e non vede anamnesi, radiografie o foto."
+    "description": "Lavora alla reception: prenota, sposta, conferma e annulla gli appuntamenti, tiene aggiornate le cartelle dei pazienti e i viaggi (arrivi, transfer dall'aeroporto), registra le assenze e legge le recensioni dei pazienti. Non può modificare trattamenti, team o impostazioni e non vede anamnesi, radiografie o foto."
   },
   "clinic_dentist": {
     "name": "Dentista",
@@ -13,6 +13,6 @@
   },
   "clinic_coordinator": {
     "name": "Coordinatore pazienti",
-    "description": "Gestisce le richieste di preventivo dal portale e dal sito della clinica: risponde ai pazienti, chiede radiografie e foto, prepara e invia i preventivi, apre la loro cartella paziente e pianifica i loro viaggi. Consulta trattamenti, team e appuntamenti."
+    "description": "Gestisce le richieste di preventivo dal portale e dal sito dello studio: risponde ai pazienti, chiede radiografie e foto, prepara e invia i preventivi, apre la cartella del paziente, organizza i viaggi e prenota le visite. Legge i trattamenti e il team."
   }
 }

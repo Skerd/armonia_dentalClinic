@@ -59,6 +59,8 @@ export const INQUIRY_INBOX_TAB_KEYS = Object.keys(INQUIRY_INBOX_TABS) as Inquiry
 export type InquiryStatus = (typeof INQUIRY_STATUSES)[number];
 /** Statuses in which the clinic and the patient can still talk and add files. */
 export const INQUIRY_OPEN_STATUSES: readonly InquiryStatus[] = ["new", "in_review", "info_requested", "quoted"];
+/** Where the request ended without this clinic: it gave back the patient's files and medical history (DT-08, DT-35). */
+export const INQUIRY_RELEASED_STATUSES: readonly InquiryStatus[] = ["declined", "lost", "withdrawn"];
 
 /** What a clinic can ask the patient for before it can quote. */
 export const INFO_REQUEST_KINDS = ["opg", "cbct", "photos", "medical_history", "other"] as const;

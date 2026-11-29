@@ -5,7 +5,7 @@
   },
   "clinic_receptionist": {
     "name": "Recepsionist",
-    "description": "Punon në recepsion: rezervon, zhvendos, konfirmon dhe anulon takimet, mban të përditësuara dosjet e pacientëve dhe udhëtimet (mbërritjet, transfertat nga aeroporti), regjistron lejet dhe publikon vlerësimet e pacientëve. Nuk mund të ndryshojë trajtimet, ekipin ose cilësimet dhe nuk sheh historikun mjekësor, radiografitë ose fotot."
+    "description": "Punon në recepsion: rezervon, zhvendos, konfirmon dhe anulon takimet, mban të përditësuara dosjet e pacientëve dhe udhëtimet (mbërritjet, transfertat nga aeroporti), regjistron lejet dhe lexon vlerësimet e pacientëve. Nuk mund të ndryshojë trajtimet, ekipin ose cilësimet dhe nuk sheh historikun mjekësor, radiografitë ose fotot."
   },
   "clinic_dentist": {
     "name": "Stomatolog",
@@ -13,6 +13,6 @@
   },
   "clinic_coordinator": {
     "name": "Koordinator pacientësh",
-    "description": "Trajton kërkesat për preventiv nga portali dhe faqja e klinikës: u përgjigjet pacientëve, kërkon radiografi dhe foto, përgatit dhe dërgon preventivë, hap dosjen e pacientit dhe planifikon udhëtimet e tyre. Lexon trajtimet, ekipin dhe takimet."
+    "description": "Trajton kërkesat për ofertë nga portali dhe faqja e klinikës: u përgjigjet pacientëve, kërkon radiografi dhe foto, përgatit dhe dërgon ofertat, hap dosjen e pacientit, planifikon udhëtimet dhe rezervon vizitat. Lexon trajtimet dhe ekipin."
   }
 }

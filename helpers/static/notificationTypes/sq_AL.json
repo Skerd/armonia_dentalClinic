@@ -22,6 +22,11 @@
         "message": "{count} takime të kaluara janë ende të hapura. Shënoni secilin si të kryer ose si mungesë.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
+      "CLINIC_REVIEW_NEW": {
+        "title": "Vlerësim i ri nga pacienti",
+        "message": "Një pacient vlerësoi vizitën {number}",
+        "link": "/dentalClinic/reviews"
+      },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Takim në pritje të konfirmimit",
         "message": "Takimi {number} më {when} ende pret konfirmimin tuaj",

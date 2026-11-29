@@ -40,7 +40,8 @@ const PatientHomeDentistDef = {
 export const PatientSchemaDef = {
     firstName:         {type: "string", required: true, min: 1, max: PATIENT_NAME_MAX},
     lastName:          {type: "string", required: true, min: 1, max: PATIENT_NAME_MAX},
-    dateOfBirth:       {type: "date", required: false, validation: "notInTheFuture"},
+    /** A calendar day ("1980-04-12"), never an instant: a birthday must not move across time zones (GLB-09, DS-40). */
+    dateOfBirth:       {type: "string", required: false, format: "localDate", validation: "notInTheFuture"},
     sex:               {type: "enum", required: false, options: PATIENT_SEXES},
     email:             {type: "string", required: false, format: "email"},
     phone:             {type: "string", required: false, max: PATIENT_PHONE_MAX},

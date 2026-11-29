@@ -114,6 +114,8 @@ export type PatientPlanAcceptedResponse = {data: {plan: PatientPlan}};
 export type PatientTripView = {
     _id: string;
     clinic: {_id: string; name: string};
+    /** The clinic's time zone: arrival and departure read on its clock, wherever the patient is (DT-22). */
+    timeZone: string;
     phase?: number;
     phaseTitle?: string;
     status: PatientTripStatus;

@@ -22,6 +22,11 @@
         "message": "{count} rendez-vous passés sont encore ouverts. Marquez chacun comme terminé ou absent.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
+      "CLINIC_REVIEW_NEW": {
+        "title": "Nouvel avis de patient",
+        "message": "Un patient a évalué sa visite {number}",
+        "link": "/dentalClinic/reviews"
+      },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Rendez-vous en attente de confirmation",
         "message": "Le rendez-vous {number} du {when} attend toujours votre confirmation",

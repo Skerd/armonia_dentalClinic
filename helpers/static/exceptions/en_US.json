@@ -62,6 +62,10 @@
         "message": "Appointments can be booked at most {} days ahead.",
         "error_code": "appointment_too_far_ahead"
     },
+    "clinic_currency_change_with_prices": {
+        "message": "{} treatments have prices in the current currency. Clear those prices, change the currency, then price them again: a price is never converted.",
+        "error_code": "clinic_currency_change_with_prices"
+    },
     "appointment_too_soon": {
         "message": "Appointments must be booked at least {} hours ahead.",
         "error_code": "appointment_too_soon"

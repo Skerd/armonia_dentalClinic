@@ -22,6 +22,11 @@
         "message": "{count} vergangene Termine sind noch offen. Markieren Sie jeden als abgeschlossen oder nicht erschienen.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
+      "CLINIC_REVIEW_NEW": {
+        "title": "Neue Patientenbewertung",
+        "message": "Ein Patient hat seinen Besuch {number} bewertet",
+        "link": "/dentalClinic/reviews"
+      },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Termin wartet auf Bestätigung",
         "message": "Der Termin {number} am {when} wartet noch auf Ihre Bestätigung",

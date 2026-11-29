@@ -62,6 +62,10 @@
         "message": "Les rendez-vous peuvent être pris au plus {} jours à l'avance.",
         "error_code": "appointment_too_far_ahead"
     },
+    "clinic_currency_change_with_prices": {
+        "message": "{} soins ont un prix dans la devise actuelle. Effacez ces prix, changez la devise, puis saisissez-les à nouveau : un prix n'est jamais converti.",
+        "error_code": "clinic_currency_change_with_prices"
+    },
     "appointment_too_soon": {
         "message": "Les rendez-vous doivent être pris au moins {} heures à l'avance.",
         "error_code": "appointment_too_soon"

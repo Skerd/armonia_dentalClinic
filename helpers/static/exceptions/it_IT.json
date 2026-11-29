@@ -62,6 +62,10 @@
         "message": "Gli appuntamenti si possono prenotare al massimo {} giorni prima.",
         "error_code": "appointment_too_far_ahead"
     },
+    "clinic_currency_change_with_prices": {
+        "message": "{} trattamenti hanno un prezzo nella valuta attuale. Cancella quei prezzi, cambia la valuta e poi inseriscili di nuovo: un prezzo non viene mai convertito.",
+        "error_code": "clinic_currency_change_with_prices"
+    },
     "appointment_too_soon": {
         "message": "Gli appuntamenti vanno prenotati con almeno {} ore di anticipo.",
         "error_code": "appointment_too_soon"

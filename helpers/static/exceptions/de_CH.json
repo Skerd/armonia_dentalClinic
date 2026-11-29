@@ -62,6 +62,10 @@
         "message": "Termine können höchstens {} Tage im Voraus gebucht werden.",
         "error_code": "appointment_too_far_ahead"
     },
+    "clinic_currency_change_with_prices": {
+        "message": "{} Behandlungen haben Preise in der aktuellen Währung. Entfernen Sie diese Preise, ändern Sie die Währung und erfassen Sie die Preise neu: Ein Preis wird nie umgerechnet.",
+        "error_code": "clinic_currency_change_with_prices"
+    },
     "appointment_too_soon": {
         "message": "Termine müssen mindestens {} Stunden im Voraus gebucht werden.",
         "error_code": "appointment_too_soon"

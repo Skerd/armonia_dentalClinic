@@ -22,6 +22,11 @@
         "message": "{count} appuntamenti passati sono ancora aperti. Segna ciascuno come completato o mancato.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
+      "CLINIC_REVIEW_NEW": {
+        "title": "Nuova recensione di un paziente",
+        "message": "Un paziente ha recensito la visita {number}",
+        "link": "/dentalClinic/reviews"
+      },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Appuntamento in attesa di conferma",
         "message": "L'appuntamento {number} del {when} attende ancora la vostra conferma",

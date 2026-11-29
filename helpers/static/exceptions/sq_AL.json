@@ -62,6 +62,10 @@
         "message": "Takimet mund të rezervohen më së shumti {} ditë përpara.",
         "error_code": "appointment_too_far_ahead"
     },
+    "clinic_currency_change_with_prices": {
+        "message": "{} trajtime kanë çmime në monedhën aktuale. Fshini ato çmime, ndryshoni monedhën dhe pastaj vendosini përsëri: një çmim nuk konvertohet kurrë.",
+        "error_code": "clinic_currency_change_with_prices"
+    },
     "appointment_too_soon": {
         "message": "Takimet duhet të rezervohen të paktën {} orë përpara.",
         "error_code": "appointment_too_soon"
