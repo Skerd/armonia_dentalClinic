@@ -66,6 +66,10 @@
         "message": "{} treatments have prices in the current currency. Clear those prices, change the currency, then price them again: a price is never converted.",
         "error_code": "clinic_currency_change_with_prices"
     },
+    "patient_history_link_no_email": {
+        "message": "This patient's folder has no email address. Add one, or fill in the questionnaire with them at the desk.",
+        "error_code": "patient_history_link_no_email"
+    },
     "appointment_too_soon": {
         "message": "Appointments must be booked at least {} hours ahead.",
         "error_code": "appointment_too_soon"

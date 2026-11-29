@@ -66,6 +66,10 @@
         "message": "{} trajtime kanë çmime në monedhën aktuale. Fshini ato çmime, ndryshoni monedhën dhe pastaj vendosini përsëri: një çmim nuk konvertohet kurrë.",
         "error_code": "clinic_currency_change_with_prices"
     },
+    "patient_history_link_no_email": {
+        "message": "Kjo dosje pacienti nuk ka adresë email. Shtoni një, ose plotësojeni pyetësorin me pacientin në recepsion.",
+        "error_code": "patient_history_link_no_email"
+    },
     "appointment_too_soon": {
         "message": "Takimet duhet të rezervohen të paktën {} orë përpara.",
         "error_code": "appointment_too_soon"

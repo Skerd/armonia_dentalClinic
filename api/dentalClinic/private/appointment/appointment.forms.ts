@@ -50,6 +50,8 @@ export const CreateAppointmentFormDef = {
     patientLanguage: {type: "enum", required: false, options: PATIENT_LANGUAGES},
     customer:       {type: "objectId", required: false},
     note:           {type: "string", required: false, max: APPOINTMENT_NOTE_MAX},
+    /** Staff book on purpose outside the dentist's hours or in the past (an emergency, a visit recorded afterwards, TD-B294). */
+    outsideHours:   {type: "boolean", required: false},
     idempotencyKey: {type: "string", required: true, ...APPOINTMENT_IDEMPOTENCY_KEY},
 } as const;
 export type CreateAppointmentFormType = InferCreateForm<typeof CreateAppointmentFormDef>;

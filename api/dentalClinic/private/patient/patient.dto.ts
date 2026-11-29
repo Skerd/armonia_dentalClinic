@@ -16,6 +16,8 @@ export type Patient = DeletedData & OwnershipData & LifeCycleData & {
     firstName: string;
     lastName: string;
     dateOfBirth?: string;
+    /** Quotes sent and waiting for the patient's answer; on list rows only (TD-F176). */
+    openQuotes?: number;
     sex?: PatientSex;
     email?: string;
     phone?: string;

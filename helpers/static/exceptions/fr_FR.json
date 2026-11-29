@@ -66,6 +66,10 @@
         "message": "{} soins ont un prix dans la devise actuelle. Effacez ces prix, changez la devise, puis saisissez-les à nouveau : un prix n'est jamais converti.",
         "error_code": "clinic_currency_change_with_prices"
     },
+    "patient_history_link_no_email": {
+        "message": "Ce dossier patient n'a pas d'adresse e-mail. Ajoutez-en une, ou remplissez le questionnaire avec le patient à l'accueil.",
+        "error_code": "patient_history_link_no_email"
+    },
     "appointment_too_soon": {
         "message": "Les rendez-vous doivent être pris au moins {} heures à l'avance.",
         "error_code": "appointment_too_soon"

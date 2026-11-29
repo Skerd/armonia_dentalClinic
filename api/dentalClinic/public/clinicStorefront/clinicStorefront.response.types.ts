@@ -167,3 +167,7 @@ export type ClinicPublishedReview = {
 export type ClinicReviewsResponse = {
     data: {average: number; count: number; reviews: ClinicPublishedReview[]};
 };
+
+/** Who the emailed questionnaire link is for (TD-B295): their first name and the clinic, never earlier answers. */
+export type HistoryLinkResponse = {data: {firstName: string; clinicName: string}};
+export type HistoryLinkSavedResponse = {data: {saved: true}};

@@ -28,6 +28,8 @@ export type AppointmentTimelineEvent = (typeof APPOINTMENT_TIMELINE_EVENTS)[numb
 
 /** `purpose` of the guest "manage your appointment" link. */
 export const APPOINTMENT_LINK_PURPOSE = "appointment";
+/** The emailed link a patient fills their medical history in with (TD-B295); one use, then it stops working. */
+export const PATIENT_HISTORY_LINK_PURPOSE = "patientHistory";
 
 export const APPOINTMENT_PATIENT_NAME_MAX = 64;
 export const APPOINTMENT_PATIENT_PHONE_MAX = 32;

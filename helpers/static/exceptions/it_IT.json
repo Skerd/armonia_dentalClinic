@@ -66,6 +66,10 @@
         "message": "{} trattamenti hanno un prezzo nella valuta attuale. Cancella quei prezzi, cambia la valuta e poi inseriscili di nuovo: un prezzo non viene mai convertito.",
         "error_code": "clinic_currency_change_with_prices"
     },
+    "patient_history_link_no_email": {
+        "message": "Questa cartella del paziente non ha un indirizzo email. Aggiungine uno, oppure compila il questionario con il paziente in reception.",
+        "error_code": "patient_history_link_no_email"
+    },
     "appointment_too_soon": {
         "message": "Gli appuntamenti vanno prenotati con almeno {} ore di anticipo.",
         "error_code": "appointment_too_soon"

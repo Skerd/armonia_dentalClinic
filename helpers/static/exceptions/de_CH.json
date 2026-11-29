@@ -66,6 +66,10 @@
         "message": "{} Behandlungen haben Preise in der aktuellen Währung. Entfernen Sie diese Preise, ändern Sie die Währung und erfassen Sie die Preise neu: Ein Preis wird nie umgerechnet.",
         "error_code": "clinic_currency_change_with_prices"
     },
+    "patient_history_link_no_email": {
+        "message": "Diese Patientenakte hat keine E-Mail-Adresse. Erfassen Sie eine oder füllen Sie den Fragebogen am Empfang mit dem Patienten aus.",
+        "error_code": "patient_history_link_no_email"
+    },
     "appointment_too_soon": {
         "message": "Termine müssen mindestens {} Stunden im Voraus gebucht werden.",
         "error_code": "appointment_too_soon"
