@@ -4,96 +4,115 @@
     "codes": {
       "APPOINTMENT_NEW": {
         "title": "Takim i ri",
+        "description": "Dërgohet kur një pacient rezervon një takim online. E marrin punonjësit e zgjedhur për rezervimet te cilësimet e klinikës, ose administratorët e klinikës nëse nuk është zgjedhur askush.",
         "message": "Takim i ri {number} më {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_CANCELLED": {
         "title": "Takimi u anulua nga pacienti",
+        "description": "Dërgohet kur një pacient e anulon vetë takimin online. E marrin punonjësit e zgjedhur për rezervimet te cilësimet e klinikës, ose administratorët e klinikës nëse nuk është zgjedhur askush.",
         "message": "Takimi {number} më {when} u anulua nga pacienti",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_RESCHEDULED": {
         "title": "Takim i zhvendosur nga pacienti",
+        "description": "Dërgohet kur një pacient e zhvendos vetë takimin online në një orë tjetër. E marrin punonjësit e zgjedhur për rezervimet te cilësimet e klinikës, ose administratorët e klinikës nëse nuk është zgjedhur askush.",
         "message": "Pacienti e zhvendosi takimin {number} në {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENTS_TO_CLOSE": {
         "title": "Takime të kaluara ende të hapura",
+        "description": "Dërgohet çdo mëngjes për sa kohë takimet e kaluara nuk janë shënuar si të kryera ose si mungesë. E marrin punonjësit e zgjedhur për rezervimet te cilësimet e klinikës, ose administratorët e klinikës nëse nuk është zgjedhur askush.",
         "message": "{count} takime të kaluara janë ende të hapura. Shënoni secilin si të kryer ose si mungesë.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
       "CLINIC_REVIEW_NEW": {
         "title": "Vlerësim i ri nga pacienti",
+        "description": "Dërgohet kur një pacient vlerëson një vizitë të kryer; vlerësimi shfaqet menjëherë. E marrin punonjësit e zgjedhur për rezervimet te cilësimet e klinikës, ose administratorët e klinikës nëse nuk është zgjedhur askush.",
         "message": "Një pacient vlerësoi vizitën {number}",
         "link": "/dentalClinic/reviews"
       },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Takim në pritje të konfirmimit",
+        "description": "Dërgohet një herë kur një kërkesë për takim online pret konfirmimin tuaj prej 2 orësh. E marrin punonjësit e zgjedhur për rezervimet te cilësimet e klinikës, ose administratorët e klinikës nëse nuk është zgjedhur askush.",
         "message": "Takimi {number} më {when} ende pret konfirmimin tuaj",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_NOT_CONFIRMED": {
         "title": "Kërkesë për takim e pakonfirmuar",
+        "description": "Dërgohet kur një kërkesë për takim online ende nuk është konfirmuar 2 orë para fillimit: anulohet dhe pacienti njoftohet. E marrin punonjësit e zgjedhur për rezervimet te cilësimet e klinikës, ose administratorët e klinikës nëse nuk është zgjedhur askush.",
         "message": "Takimi {number} më {when} u anulua: askush nuk e konfirmoi në kohë. Pacienti u njoftua.",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "INQUIRY_NEW": {
         "title": "Kërkesë e re për ofertë",
+        "description": "Dërgohet kur një pacient i dërgon klinikës suaj një kërkesë për ofertë nga portali ose faqja juaj. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Kërkesë e re për ofertë {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_ASSIGNED": {
         "title": "Kërkesë e caktuar për ju",
+        "description": "Dërgohet kur një koleg ju cakton një kërkesë për ofertë; nuk dërgohet asgjë kur ia caktoni vetes. E merr vetëm personi i caktuar.",
         "message": "Kërkesa {number} ju është caktuar juve",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CONTACT_SHARED": {
         "title": "Pacienti ndau kontaktet",
+        "description": "Dërgohet kur një pacient i lejon klinikës suaj të shohë emrin, email-in dhe telefonin në një kërkesë, që ta kontaktoni. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Pacienti i kërkesës {number} ndau kontaktet e tij: tani mund ta telefononi ose t'i shkruani",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MESSAGE": {
         "title": "Mesazh i ri nga pacienti",
+        "description": "Dërgohet kur një pacient shkruan një mesazh në një kërkesë për ofertë. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Mesazh i ri nga pacienti për kërkesën {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_FILES_ADDED": {
         "title": "Pacienti shtoi skedarë",
+        "description": "Dërgohet kur një pacient shton skedarë, si radiografi ose foto, në një kërkesë për ofertë. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Pacienti shtoi skedarë në kërkesën {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MEDICAL_HISTORY": {
         "title": "Historia mjekësore u plotësua",
+        "description": "Dërgohet kur një pacient plotëson dhe nënshkruan pyetësorin e historisë mjekësore për një kërkesë. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Pacienti plotësoi historinë mjekësore për kërkesën {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_WITHDRAWN": {
         "title": "Kërkesa u tërhoq",
+        "description": "Dërgohet kur një pacient tërheq kërkesën e tij për ofertë nga klinika juaj. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Kërkesa {number} u tërhoq nga pacienti",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_UNANSWERED": {
         "title": "Kërkesa ende pa përgjigje",
+        "description": "Dërgohet një herë kur një kërkesë e re për ofertë mbetet pa përgjigje më gjatë se koha e përgjigjes e caktuar te cilësimet e klinikës. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Kërkesa {number} është ende pa përgjigje",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CHOSE_ANOTHER_CLINIC": {
         "title": "Pacienti zgjodhi një klinikë tjetër",
+        "description": "Dërgohet kur një pacient që pyeti edhe klinikën tuaj pranon ofertën e një klinike tjetër, gjë që e mbyll kërkesën tuaj. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Pacienti i kërkesës {number} zgjodhi një klinikë tjetër",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "PLAN_ACCEPTED": {
         "title": "Oferta u pranua",
+        "description": "Dërgohet kur një pacient pranon online një nga ofertat tuaja, ose një koleg regjistron pranimin e tij. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Pacienti pranoi ofertën tuaj për kërkesën {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "DEPOSIT_PAID": {
         "title": "Depozita u pagua",
+        "description": "Dërgohet kur një pacient paguan online depozitën për një ofertë të pranuar. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Pacienti pagoi depozitën për kërkesën {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "TRIP_DETAILS_ADDED": {
         "title": "U shtuan detajet e udhëtimit",
+        "description": "Dërgohet kur një pacient shton ose ndryshon detajet e fluturimit ose të hotelit për një udhëtim të ardhshëm, që të organizoni marrjen. E marrin punonjësit e zgjedhur për kërkesat te cilësimet e klinikës (përndryshe administratorët) dhe personi të cilit i është caktuar.",
         "message": "Pacienti shtoi detajet e fluturimit ose të hotelit për kërkesën {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       }

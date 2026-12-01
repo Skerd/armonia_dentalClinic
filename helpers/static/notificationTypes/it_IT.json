@@ -4,96 +4,115 @@
     "codes": {
       "APPOINTMENT_NEW": {
         "title": "Nuovo appuntamento",
+        "description": "Inviata quando un paziente prenota un appuntamento online. La riceve il personale scelto per le prenotazioni nelle impostazioni della clinica, altrimenti i suoi amministratori.",
         "message": "Nuovo appuntamento {number} il {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_CANCELLED": {
         "title": "Appuntamento annullato dal paziente",
+        "description": "Inviata quando un paziente annulla da sé il suo appuntamento online. La riceve il personale scelto per le prenotazioni nelle impostazioni della clinica, altrimenti i suoi amministratori.",
         "message": "L'appuntamento {number} del {when} è stato annullato dal paziente",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_RESCHEDULED": {
         "title": "Appuntamento spostato dal paziente",
+        "description": "Inviata quando un paziente sposta da sé il suo appuntamento online a un altro orario. La riceve il personale scelto per le prenotazioni nelle impostazioni della clinica, altrimenti i suoi amministratori.",
         "message": "Il paziente ha spostato l'appuntamento {number} a {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENTS_TO_CLOSE": {
         "title": "Appuntamenti passati ancora aperti",
+        "description": "Inviata ogni mattina finché ci sono appuntamenti passati non segnati come completati o mancati. La riceve il personale scelto per le prenotazioni nelle impostazioni della clinica, altrimenti i suoi amministratori.",
         "message": "{count} appuntamenti passati sono ancora aperti. Segna ciascuno come completato o mancato.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
       "CLINIC_REVIEW_NEW": {
         "title": "Nuova recensione di un paziente",
+        "description": "Inviata quando un paziente recensisce una visita completata; la recensione compare subito. La riceve il personale scelto per le prenotazioni nelle impostazioni della clinica, altrimenti i suoi amministratori.",
         "message": "Un paziente ha recensito la visita {number}",
         "link": "/dentalClinic/reviews"
       },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Appuntamento in attesa di conferma",
+        "description": "Inviata una volta quando una richiesta di appuntamento online attende la tua conferma da 2 ore. La riceve il personale scelto per le prenotazioni nelle impostazioni della clinica, altrimenti i suoi amministratori.",
         "message": "L'appuntamento {number} del {when} attende ancora la vostra conferma",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_NOT_CONFIRMED": {
         "title": "Richiesta di appuntamento non confermata",
+        "description": "Inviata quando una richiesta di appuntamento online non è ancora confermata 2 ore prima dell'inizio: viene annullata e il paziente è avvisato. La riceve il personale scelto per le prenotazioni nelle impostazioni della clinica, altrimenti i suoi amministratori.",
         "message": "L'appuntamento {number} del {when} è stato annullato: nessuno l'ha confermato in tempo. Il paziente è stato avvisato.",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "INQUIRY_NEW": {
         "title": "Nuova richiesta di preventivo",
+        "description": "Inviata quando un paziente invia alla tua clinica una richiesta di preventivo dal portale o dal tuo sito. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Nuova richiesta di preventivo {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_ASSIGNED": {
         "title": "Richiesta assegnata a te",
+        "description": "Inviata quando un collega ti assegna una richiesta di preventivo; non viene inviato nulla se te la assegni da solo. La riceve solo la persona assegnata.",
         "message": "La richiesta {number} è stata assegnata a te",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CONTACT_SHARED": {
         "title": "Il paziente ha condiviso i contatti",
+        "description": "Inviata quando un paziente mostra alla tua clinica nome, email e telefono su una richiesta, così puoi contattarlo. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Il paziente della richiesta {number} ha condiviso i suoi contatti: ora puoi chiamarlo o scrivergli",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MESSAGE": {
         "title": "Nuovo messaggio del paziente",
+        "description": "Inviata quando un paziente scrive un messaggio su una richiesta di preventivo. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Nuovo messaggio del paziente sulla richiesta {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_FILES_ADDED": {
         "title": "File aggiunti dal paziente",
+        "description": "Inviata quando un paziente aggiunge file, come radiografie o foto, a una richiesta di preventivo. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Il paziente ha aggiunto file alla richiesta {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MEDICAL_HISTORY": {
         "title": "Anamnesi compilata",
+        "description": "Inviata quando un paziente compila e firma il questionario di anamnesi per una richiesta. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Il paziente ha compilato l'anamnesi per la richiesta {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_WITHDRAWN": {
         "title": "Richiesta ritirata",
+        "description": "Inviata quando un paziente ritira la sua richiesta di preventivo alla tua clinica. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "La richiesta {number} è stata ritirata dal paziente",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_UNANSWERED": {
         "title": "Richiesta ancora senza risposta",
+        "description": "Inviata una volta quando una nuova richiesta di preventivo resta senza risposta oltre il tempo di risposta fissato nelle impostazioni della clinica. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "La richiesta {number} è ancora senza risposta",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CHOSE_ANOTHER_CLINIC": {
         "title": "Il paziente ha scelto un'altra clinica",
+        "description": "Inviata quando un paziente che aveva chiesto anche alla tua clinica accetta il preventivo di un'altra clinica, chiudendo la tua richiesta. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Il paziente della richiesta {number} ha scelto un'altra clinica",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "PLAN_ACCEPTED": {
         "title": "Preventivo accettato",
+        "description": "Inviata quando un paziente accetta online uno dei tuoi preventivi, o un collega registra la sua accettazione. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Il paziente ha accettato il tuo preventivo sulla richiesta {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "DEPOSIT_PAID": {
         "title": "Acconto pagato",
+        "description": "Inviata quando un paziente paga online l'acconto di un preventivo accettato. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Il paziente ha pagato l'acconto sulla richiesta {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "TRIP_DETAILS_ADDED": {
         "title": "Dettagli del viaggio aggiunti",
+        "description": "Inviata quando un paziente aggiunge o cambia i dettagli del volo o dell'hotel per un prossimo viaggio, così puoi organizzare il trasferimento. La riceve il personale scelto per le richieste nelle impostazioni della clinica (altrimenti gli amministratori) e la persona assegnata.",
         "message": "Il paziente ha aggiunto i dettagli del volo o dell'hotel sulla richiesta {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       }

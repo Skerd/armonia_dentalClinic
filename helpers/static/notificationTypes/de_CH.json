@@ -4,96 +4,115 @@
     "codes": {
       "APPOINTMENT_NEW": {
         "title": "Neuer Termin",
+        "description": "Wird gesendet, wenn ein Patient online einen Termin bucht. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Buchungen ausgewählt sind, sonst an die Administratoren der Klinik.",
         "message": "Neuer Termin {number} am {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_CANCELLED": {
         "title": "Termin vom Patienten abgesagt",
+        "description": "Wird gesendet, wenn ein Patient seinen Termin selbst online absagt. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Buchungen ausgewählt sind, sonst an die Administratoren der Klinik.",
         "message": "Termin {number} am {when} wurde vom Patienten abgesagt",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_RESCHEDULED": {
         "title": "Termin vom Patienten verschoben",
+        "description": "Wird gesendet, wenn ein Patient seinen Termin selbst online auf eine andere Zeit verschiebt. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Buchungen ausgewählt sind, sonst an die Administratoren der Klinik.",
         "message": "Der Patient hat Termin {number} auf {when} verschoben",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENTS_TO_CLOSE": {
         "title": "Vergangene Termine noch offen",
+        "description": "Wird jeden Morgen gesendet, solange vergangene Termine noch nicht als abgeschlossen oder nicht erschienen markiert sind. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Buchungen ausgewählt sind, sonst an die Administratoren der Klinik.",
         "message": "{count} vergangene Termine sind noch offen. Markieren Sie jeden als abgeschlossen oder nicht erschienen.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
       "CLINIC_REVIEW_NEW": {
         "title": "Neue Patientenbewertung",
+        "description": "Wird gesendet, wenn ein Patient einen abgeschlossenen Besuch bewertet; die Bewertung erscheint sofort. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Buchungen ausgewählt sind, sonst an die Administratoren der Klinik.",
         "message": "Ein Patient hat seinen Besuch {number} bewertet",
         "link": "/dentalClinic/reviews"
       },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Termin wartet auf Bestätigung",
+        "description": "Wird einmal gesendet, wenn eine Online-Terminanfrage seit 2 Stunden auf Ihre Bestätigung wartet. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Buchungen ausgewählt sind, sonst an die Administratoren der Klinik.",
         "message": "Der Termin {number} am {when} wartet noch auf Ihre Bestätigung",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_NOT_CONFIRMED": {
         "title": "Terminanfrage nicht bestätigt",
+        "description": "Wird gesendet, wenn eine Online-Terminanfrage 2 Stunden vor Beginn noch nicht bestätigt ist: sie wird abgesagt und der Patient informiert. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Buchungen ausgewählt sind, sonst an die Administratoren der Klinik.",
         "message": "Der Termin {number} am {when} wurde abgesagt: niemand hat ihn rechtzeitig bestätigt. Der Patient wurde informiert.",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "INQUIRY_NEW": {
         "title": "Neue Kostenvoranschlagsanfrage",
+        "description": "Wird gesendet, wenn ein Patient Ihrer Klinik über das Portal oder Ihre Website eine Kostenvoranschlagsanfrage sendet. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Neue Kostenvoranschlagsanfrage {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_ASSIGNED": {
         "title": "Anfrage Ihnen zugewiesen",
+        "description": "Wird gesendet, wenn Ihnen jemand aus dem Team eine Kostenvoranschlagsanfrage zuweist; weisen Sie sie sich selbst zu, wird nichts gesendet. Geht nur an die zugewiesene Person.",
         "message": "Die Anfrage {number} wurde Ihnen zugewiesen",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CONTACT_SHARED": {
         "title": "Patient hat Kontaktdaten geteilt",
+        "description": "Wird gesendet, wenn ein Patient Ihrer Klinik bei einer Anfrage Namen, E-Mail und Telefon freigibt, damit Sie ihn kontaktieren können. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Der Patient der Anfrage {number} hat seine Kontaktdaten geteilt: Sie können ihn jetzt anrufen oder anschreiben",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MESSAGE": {
         "title": "Neue Patientennachricht",
+        "description": "Wird gesendet, wenn ein Patient zu einer Kostenvoranschlagsanfrage eine Nachricht schreibt. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Neue Patientennachricht zur Anfrage {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_FILES_ADDED": {
         "title": "Patient hat Dateien hinzugefügt",
+        "description": "Wird gesendet, wenn ein Patient einer Kostenvoranschlagsanfrage Dateien hinzufügt, etwa Röntgenbilder oder Fotos. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Der Patient hat der Anfrage {number} Dateien hinzugefügt",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MEDICAL_HISTORY": {
         "title": "Anamnese ausgefüllt",
+        "description": "Wird gesendet, wenn ein Patient den Anamnesebogen zu einer Anfrage ausfüllt und unterschreibt. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Der Patient hat die Anamnese für die Anfrage {number} ausgefüllt",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_WITHDRAWN": {
         "title": "Anfrage zurückgezogen",
+        "description": "Wird gesendet, wenn ein Patient seine Kostenvoranschlagsanfrage bei Ihrer Klinik zurückzieht. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Anfrage {number} wurde vom Patienten zurückgezogen",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_UNANSWERED": {
         "title": "Anfrage noch unbeantwortet",
+        "description": "Wird einmal gesendet, wenn eine neue Kostenvoranschlagsanfrage länger als die in den Klinikeinstellungen festgelegte Antwortzeit unbeantwortet ist. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Anfrage {number} ist noch unbeantwortet",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CHOSE_ANOTHER_CLINIC": {
         "title": "Patient hat eine andere Klinik gewählt",
+        "description": "Wird gesendet, wenn ein Patient, der auch Ihre Klinik angefragt hat, den Kostenvoranschlag einer anderen Klinik annimmt; Ihre Anfrage wird damit geschlossen. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Der Patient der Anfrage {number} hat eine andere Klinik gewählt",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "PLAN_ACCEPTED": {
         "title": "Kostenvoranschlag angenommen",
+        "description": "Wird gesendet, wenn ein Patient einen Ihrer Kostenvoranschläge online annimmt oder jemand aus dem Team seine Zusage erfasst. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Der Patient hat Ihren Kostenvoranschlag zur Anfrage {number} angenommen",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "DEPOSIT_PAID": {
         "title": "Anzahlung bezahlt",
+        "description": "Wird gesendet, wenn ein Patient die Anzahlung für einen angenommenen Kostenvoranschlag online bezahlt. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Der Patient hat die Anzahlung zur Anfrage {number} bezahlt",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "TRIP_DETAILS_ADDED": {
         "title": "Reisedetails hinzugefügt",
+        "description": "Wird gesendet, wenn ein Patient Flug- oder Hoteldetails für eine bevorstehende Reise erfasst oder ändert, damit Sie die Abholung planen können. Geht an die Mitarbeitenden, die in den Klinikeinstellungen für Anfragen ausgewählt sind (sonst an die Administratoren), und an die zugewiesene Person.",
         "message": "Der Patient hat Flug- oder Hoteldetails zur Anfrage {number} hinzugefügt",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       }

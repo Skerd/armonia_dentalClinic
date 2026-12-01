@@ -4,96 +4,115 @@
     "codes": {
       "APPOINTMENT_NEW": {
         "title": "New appointment",
+        "description": "Sent when a patient books an appointment online. Goes to the staff chosen for booking alerts in the clinic settings, or else to the clinic's admins.",
         "message": "New appointment {number} on {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_CANCELLED": {
         "title": "Appointment cancelled by the patient",
+        "description": "Sent when a patient cancels their own appointment online. Goes to the staff chosen for booking alerts in the clinic settings, or else to the clinic's admins.",
         "message": "Appointment {number} on {when} was cancelled by the patient",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_RESCHEDULED": {
         "title": "Appointment moved by the patient",
+        "description": "Sent when a patient moves their own appointment online to another time. Goes to the staff chosen for booking alerts in the clinic settings, or else to the clinic's admins.",
         "message": "The patient moved appointment {number} to {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENTS_TO_CLOSE": {
         "title": "Past appointments still open",
+        "description": "Sent every morning while past appointments are not yet marked completed or no-show. Goes to the staff chosen for booking alerts in the clinic settings, or else to the clinic's admins.",
         "message": "{count} past appointments are still open. Mark each one completed or no-show.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
       "CLINIC_REVIEW_NEW": {
         "title": "New patient review",
+        "description": "Sent when a patient reviews a completed visit; the review is shown at once. Goes to the staff chosen for booking alerts in the clinic settings, or else to the clinic's admins.",
         "message": "A patient reviewed their visit {number}",
         "link": "/dentalClinic/reviews"
       },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Appointment waiting for confirmation",
+        "description": "Sent once when an online booking request has waited 2 hours for your confirmation. Goes to the staff chosen for booking alerts in the clinic settings, or else to the clinic's admins.",
         "message": "Appointment {number} on {when} still waits for your confirmation",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_NOT_CONFIRMED": {
         "title": "Appointment request not confirmed",
+        "description": "Sent when an online booking request is still unconfirmed 2 hours before its start: it is cancelled and the patient is told. Goes to the staff chosen for booking alerts in the clinic settings, or else to the clinic's admins.",
         "message": "Appointment {number} on {when} was cancelled: nobody confirmed it in time. The patient was told.",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "INQUIRY_NEW": {
         "title": "New estimate request",
+        "description": "Sent when a patient sends your clinic an estimate request from the portal or your website. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "New estimate request {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_ASSIGNED": {
         "title": "Request assigned to you",
+        "description": "Sent when a colleague assigns an estimate request to you; nothing is sent when you assign it to yourself. Goes only to the person assigned.",
         "message": "Request {number} was assigned to you",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CONTACT_SHARED": {
         "title": "Patient shared their contact",
+        "description": "Sent when a patient lets your clinic see their name, email and phone on a request, so you can contact them. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "The patient of request {number} shared their contact details: you can call or write to them now",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MESSAGE": {
         "title": "New patient message",
+        "description": "Sent when a patient writes a message on an estimate request. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "New patient message on request {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_FILES_ADDED": {
         "title": "Patient added files",
+        "description": "Sent when a patient adds files, such as X-rays or photos, to an estimate request. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "The patient added files to request {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MEDICAL_HISTORY": {
         "title": "Medical history filled in",
+        "description": "Sent when a patient fills in and signs the medical history questionnaire for a request. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "The patient filled in the medical history for request {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_WITHDRAWN": {
         "title": "Request withdrawn",
+        "description": "Sent when a patient withdraws their estimate request from your clinic. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "Request {number} was withdrawn by the patient",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_UNANSWERED": {
         "title": "Request still unanswered",
+        "description": "Sent once when a new estimate request has had no answer for longer than the response time set in your clinic settings. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "Request {number} is still unanswered",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CHOSE_ANOTHER_CLINIC": {
         "title": "Patient chose another clinic",
+        "description": "Sent when a patient who also asked your clinic accepts another clinic's quote, which closes your request. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "The patient of request {number} chose another clinic",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "PLAN_ACCEPTED": {
         "title": "Quote accepted",
+        "description": "Sent when a patient accepts one of your quotes online, or a colleague records their acceptance. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "The patient accepted your quote on request {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "DEPOSIT_PAID": {
         "title": "Deposit paid",
+        "description": "Sent when a patient pays the deposit for an accepted quote online. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "The patient paid the deposit on request {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "TRIP_DETAILS_ADDED": {
         "title": "Trip details added",
+        "description": "Sent when a patient adds or changes their flight or hotel details for a coming trip, so you can arrange the pickup. Goes to the staff chosen for request alerts in the clinic settings (else the admins) and the person assigned.",
         "message": "The patient added flight or hotel details on request {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       }

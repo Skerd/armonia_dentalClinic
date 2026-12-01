@@ -4,96 +4,115 @@
     "codes": {
       "APPOINTMENT_NEW": {
         "title": "Nouveau rendez-vous",
+        "description": "Envoyée lorsqu'un patient prend un rendez-vous en ligne. Destinataires : le personnel choisi pour les réservations dans les paramètres de la clinique, sinon ses administrateurs.",
         "message": "Nouveau rendez-vous {number} le {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_CANCELLED": {
         "title": "Rendez-vous annulé par le patient",
+        "description": "Envoyée lorsqu'un patient annule lui-même son rendez-vous en ligne. Destinataires : le personnel choisi pour les réservations dans les paramètres de la clinique, sinon ses administrateurs.",
         "message": "Le rendez-vous {number} du {when} a été annulé par le patient",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_RESCHEDULED": {
         "title": "Rendez-vous déplacé par le patient",
+        "description": "Envoyée lorsqu'un patient déplace lui-même son rendez-vous en ligne à un autre moment. Destinataires : le personnel choisi pour les réservations dans les paramètres de la clinique, sinon ses administrateurs.",
         "message": "Le patient a déplacé le rendez-vous {number} au {when}",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENTS_TO_CLOSE": {
         "title": "Rendez-vous passés encore ouverts",
+        "description": "Envoyée chaque matin tant que des rendez-vous passés ne sont pas marqués comme terminés ou absents. Destinataires : le personnel choisi pour les réservations dans les paramètres de la clinique, sinon ses administrateurs.",
         "message": "{count} rendez-vous passés sont encore ouverts. Marquez chacun comme terminé ou absent.",
         "link": "/dentalClinic/appointments?qf_when=toClose"
       },
       "CLINIC_REVIEW_NEW": {
         "title": "Nouvel avis de patient",
+        "description": "Envoyée lorsqu'un patient évalue une visite terminée ; l'avis s'affiche aussitôt. Destinataires : le personnel choisi pour les réservations dans les paramètres de la clinique, sinon ses administrateurs.",
         "message": "Un patient a évalué sa visite {number}",
         "link": "/dentalClinic/reviews"
       },
       "APPOINTMENT_AWAITING_CONFIRMATION": {
         "title": "Rendez-vous en attente de confirmation",
+        "description": "Envoyée une fois lorsqu'une demande de rendez-vous en ligne attend votre confirmation depuis 2 heures. Destinataires : le personnel choisi pour les réservations dans les paramètres de la clinique, sinon ses administrateurs.",
         "message": "Le rendez-vous {number} du {when} attend toujours votre confirmation",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "APPOINTMENT_NOT_CONFIRMED": {
         "title": "Demande de rendez-vous non confirmée",
+        "description": "Envoyée lorsqu'une demande de rendez-vous en ligne n'est toujours pas confirmée 2 heures avant le début : elle est annulée et le patient est prévenu. Destinataires : le personnel choisi pour les réservations dans les paramètres de la clinique, sinon ses administrateurs.",
         "message": "Le rendez-vous {number} du {when} a été annulé : personne ne l'a confirmé à temps. Le patient a été prévenu.",
         "link": "/dentalClinic/appointments?open={appointmentId}"
       },
       "INQUIRY_NEW": {
         "title": "Nouvelle demande de devis",
+        "description": "Envoyée lorsqu'un patient envoie une demande de devis à votre clinique depuis le portail ou votre site. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Nouvelle demande de devis {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_ASSIGNED": {
         "title": "Demande qui vous est attribuée",
+        "description": "Envoyée lorsqu'un collègue vous attribue une demande de devis ; rien n'est envoyé si vous vous l'attribuez vous-même. Seule la personne assignée la reçoit.",
         "message": "La demande {number} vous a été attribuée",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CONTACT_SHARED": {
         "title": "Le patient a partagé ses coordonnées",
+        "description": "Envoyée lorsqu'un patient montre à votre clinique son nom, son e-mail et son téléphone sur une demande, pour que vous puissiez le contacter. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Le patient de la demande {number} a partagé ses coordonnées : vous pouvez maintenant l'appeler ou lui écrire",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MESSAGE": {
         "title": "Nouveau message du patient",
+        "description": "Envoyée lorsqu'un patient écrit un message sur une demande de devis. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Nouveau message du patient sur la demande {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_FILES_ADDED": {
         "title": "Fichiers ajoutés par le patient",
+        "description": "Envoyée lorsqu'un patient ajoute des fichiers, comme des radios ou des photos, à une demande de devis. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Le patient a ajouté des fichiers à la demande {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_MEDICAL_HISTORY": {
         "title": "Antécédents médicaux remplis",
+        "description": "Envoyée lorsqu'un patient remplit et signe le questionnaire d'antécédents médicaux d'une demande. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Le patient a rempli ses antécédents médicaux pour la demande {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_WITHDRAWN": {
         "title": "Demande retirée",
+        "description": "Envoyée lorsqu'un patient retire sa demande de devis auprès de votre clinique. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "La demande {number} a été retirée par le patient",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_UNANSWERED": {
         "title": "Demande toujours sans réponse",
+        "description": "Envoyée une fois lorsqu'une nouvelle demande de devis reste sans réponse au-delà du délai de réponse fixé dans les paramètres de la clinique. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "La demande {number} est toujours sans réponse",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "INQUIRY_CHOSE_ANOTHER_CLINIC": {
         "title": "Le patient a choisi une autre clinique",
+        "description": "Envoyée lorsqu'un patient qui avait aussi sollicité votre clinique accepte le devis d'une autre clinique, ce qui clôt votre demande. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Le patient de la demande {number} a choisi une autre clinique",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "PLAN_ACCEPTED": {
         "title": "Devis accepté",
+        "description": "Envoyée lorsqu'un patient accepte l'un de vos devis en ligne, ou qu'un collègue enregistre son acceptation. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Le patient a accepté votre devis pour la demande {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "DEPOSIT_PAID": {
         "title": "Acompte payé",
+        "description": "Envoyée lorsqu'un patient paie en ligne l'acompte d'un devis accepté. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Le patient a payé l'acompte pour la demande {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       },
       "TRIP_DETAILS_ADDED": {
         "title": "Détails du voyage ajoutés",
+        "description": "Envoyée lorsqu'un patient ajoute ou modifie les détails de son vol ou de son hôtel pour un prochain voyage, pour que vous organisiez l'accueil. Destinataires : le personnel choisi pour les demandes dans les paramètres de la clinique (sinon ses administrateurs) et la personne assignée.",
         "message": "Le patient a ajouté les détails du vol ou de l'hôtel pour la demande {number}",
         "link": "/dentalClinic/inquiries?open={inquiryId}"
       }
