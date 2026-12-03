@@ -18,6 +18,7 @@ export type ClinicStorefrontProfile = {
     nearestAirport?: string;
     accreditations: ClinicAccreditation[];
     gallery: string[];
+    galleryVideos: string[];
 };
 
 export type ClinicStorefrontLocation = {

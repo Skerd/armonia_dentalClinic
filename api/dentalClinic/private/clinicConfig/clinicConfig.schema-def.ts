@@ -19,6 +19,7 @@ export const CLINIC_PROFILE_TEXT_MAX = 4000;
 export const CLINIC_ACCREDITATION_TEXT_MAX = 128;
 export const CLINIC_ACCREDITATIONS_MAX_ITEMS = 20;
 export const CLINIC_GALLERY_MAX_ITEMS = 12;
+export const CLINIC_GALLERY_VIDEOS_MAX = 3;
 export const CLINIC_QUOTE_VALIDITY_DAYS = {min: 1, max: 365} as const;
 
 /** The clinic's story in one language; the portal shows the visitor's language, else the first row. */
@@ -71,6 +72,7 @@ export const ClinicConfigSchemaDef = {
     profileTexts:              {type: "embeddedArray", required: false, items: ClinicProfileTextDef, maxItems: PATIENT_LANGUAGES.length},
     accreditations:            {type: "embeddedArray", required: false, items: ClinicAccreditationDef, maxItems: CLINIC_ACCREDITATIONS_MAX_ITEMS},
     gallery:                   {type: "mediaIdArray", required: false, publicAccess: true},
+    galleryVideos:             {type: "mediaIdArray", required: false, publicAccess: true},
     /** How long a sent quote can be accepted, unless the quote sets its own date. */
     quoteValidityDays:         {type: "number", required: true, ...CLINIC_QUOTE_VALIDITY_DAYS},
     /** Standard terms copied into every new quote (payment, cancellation, what is included). */

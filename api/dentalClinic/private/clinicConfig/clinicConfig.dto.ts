@@ -44,6 +44,7 @@ export type ClinicConfig = DeletedData & OwnershipData & LifeCycleData & {
     profileTexts: ClinicProfileText[];
     accreditations: ClinicAccreditation[];
     gallery?: Media[];
+    galleryVideos?: Media[];
     quoteValidityDays: number;
     quoteTerms?: string;
 };
